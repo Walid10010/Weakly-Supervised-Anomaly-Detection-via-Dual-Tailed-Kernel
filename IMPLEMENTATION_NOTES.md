@@ -48,10 +48,3 @@ porting the method:
    every member calls `set_seed(seed)` before any RNG use. The packaged
    `WSADDT` defaults to serial for portability.
 
-## Recommended follow-ups
-
-- If the tail functions are ever renamed to match their formulas
-  (item 1), keep the current functions as aliases so published behavior
-  and repository history stay reproducible.
-- Any change to items 2–4 changes numbers; bump the package minor version
-  and note it in a changelog rather than silently altering defaults.
